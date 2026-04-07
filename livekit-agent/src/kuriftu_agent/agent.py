@@ -37,6 +37,8 @@ from livekit.plugins import silero
 
 from kuriftu_agent.booking_api import BookingApiClient, BookingApiError
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("kuriftu-agent")
 session_logger = logging.getLogger("kuriftu-agent.session")
 
